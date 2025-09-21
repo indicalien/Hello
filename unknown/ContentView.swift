@@ -8,19 +8,29 @@
 import SwiftUI
 
 struct ContentView: View {
+    
+    @State private var showingAlert = false
+    
     var body: some View {
+    
         VStack {
-            Image(systemName: "globe")
-                .imageScale(.large)
-                .foregroundColor(.accentColor)
-            Text("Hello, world!")
+            
+            Button("Hello"){
+                showingAlert = true;
+            }
+            .padding(.horizontal)
+            .padding(.vertical)
+            
+            .alert("Hello World" , isPresented: $showingAlert){
+                        Button("Ok"){ }
+                    }
+            }
         }
-        .padding()
-    }
 }
 
 struct ContentView_Previews: PreviewProvider {
     static var previews: some View {
         ContentView()
+            
     }
 }
