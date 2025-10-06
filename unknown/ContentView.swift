@@ -24,6 +24,9 @@ struct ContentView: View {
             .alert("Hello World" , isPresented: $showingAlert){
                         Button("Ok"){ }
                     }
+            
+            Image(systemName: "globe")
+                .frame(width: 100, height: 100)
             }
         }
 }
